@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+</head>
+
+<body>
+    <!--header section-->
+   <div id="nav" style="background-color: rgb(44, 87, 136); padding: 50px; margin-top:30px;">
+      <h1 style="color: white;">
+         <center>Float-Based Web Layout</center>
+      </h1>
+    <!--navigation bar-->
+      <div style="border:5px solid rgba(44, 91, 151, 0.822); background-color: aqua; width: 200px;float: left; text-align: center; margin-left: 20px;">Home</div>
+      <div style="border:5px solid rgba(44, 91, 151, 0.822); background-color: aqua ; width: 200px;float: left; text-align: center;">Services</div>
+      <div style="border:5px solid rgba(44, 91, 151, 0.822); background-color: aqua; width: 200px;float: left; text-align: center;">About</div>
+      <div style="border:5px solid rgba(44, 91, 151, 0.822); background-color: aqua ; width: 200px;float: left; text-align: center;"> Content</div>
+   </div>
+     
+   <div style="background-color: rgb(139, 207, 139); padding-left: 20px; padding-right: 30px; height: 300px; width: 220px; float: left; margin-right: 20px;margin-top: 20px; padding-bottom: 5px;">
+      <h2>Sidebar</h2>
+      <p>Menu Item 1</p><hr>
+      <p>Menu Item 2</p> <hr>
+      <p>Menu Item 3</p><hr>
+      <p>Menu Item 4</p> <hr>
+      <p>Menu Item 5</p>
+   </div>
+
+   <div style="background-color: darkgray; padding-left: 300px; padding-right: 100px; height: 300px; padding-bottom: 5px ;">
+      <h2>Main Content Area</h2>
+      <p>This layout is created using CSS float properties.This sidebar is floated left,and the
+         manin content is floated right.</p>
+
+      <div>
+
+         <div
+            style="background-color: rgb(197, 175, 241); padding-left:30px; padding-right:30px; height:150px; width:280px; float: left;">
+            <h3>Float Column 1</h3>
+            <p> This column is floated left. Float was commonly used for layouts before Flexbox and CSS Grid.</p>
+         </div>
+         <div
+               style="background-color: rgb(197, 175, 241) ; padding-left:30px; padding-right:30px; height:135px; width:240px; float:right">
+               <h3>Float Column 2</h3>
+               <p> This column is also floated left. Using float for layout requires careful clearing of floats.</p>
+            </div>
+      </div>
+   </div>
+   <div style="background-color: burlywood;padding-left: 30; padding-right: 30; height: 150px;">
+       <h3>About Float Layouts</h3>
+       <p> CSS float is a proerty that positions an element to the left or right of its container,
+         
+         allowing text and inline elements to wraparound it.</p>
+       <p> While float is still useful for wrapping text around images ,
+         it's no longer the preferred method for creating complex page layouts.</p>
+   </div>
+   <div style="background-color:  rgb(44, 87, 136);color: white; padding-left:30px; padding-right:30px; height: 30px;">
+       <p><center>@2023 Float Layout Example.All rights reserved.</center>
+       </p>
+   </div>
+</body>
+
+</html>

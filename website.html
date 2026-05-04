@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header {
+            height: 60px;
+            width: 100%;
+            background-color: wheat;
+            position: sticky;
+            top: 0;
+            z-index: 12;
+
+        }
+
+        h2 {
+            position: absolute;
+            top: 0px;
+            left: 120px;
+            color: rgb(209, 70, 228);
+            padding-bottom: 5px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        p {
+            float: right;
+            margin-right: 50px;
+        }
+
+        .cont {
+            background-image: linear-gradient(to right, rgb(79, 79, 230), rgb(209, 70, 228));
+            height: 400px;
+            width: 100%;
+        }
+
+        .wel {
+            position: absolute;
+            left: 550px;
+            top: 100px;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .aw {
+            position: absolute;
+            left: 640px;
+            top: 160px;
+            color: white;
+        }
+
+        .p1 {
+            position: absolute;
+            left: 430px;
+            top: 220px;
+            color: white;
+
+        }
+
+        .p2 {
+            position: absolute;
+            left: 600px;
+            top: 250px;
+            color: white;
+        }
+
+        .ge {
+            background-color: white;
+            border-radius: 20px;
+            color: rgb(209, 70, 228);
+            position: absolute;
+            left: 630px;
+            top: 310px;
+            height: 30px;
+            width: 140px;
+            padding-top: 8px;
+            padding-left: 30px;
+        }
+
+        .ge:hover {
+            background-color: blue;
+            color: white;
+        }
+
+        .box1 {
+            position: absolute;
+            background-color: wheat;
+            border-radius: 20px;
+            margin-left: 50px;
+            margin-top: 55px;
+            width: 340px;
+            height: 175px;
+            box-shadow: 0 -5px 10px rgba(128, 128, 128, 0.678),
+                        0 5px 10px  rgba(128, 128, 128, 0.678),
+                        -5px 0 10px  rgba(128, 128, 128, 0.678),
+                        5px 0 10px  rgba(128, 128, 128, 0.678);
+            transition: transform 2s;
+           
+        }
+
+        .box1:hover {
+            background-color: rgb(219, 190, 179);
+             transition: 0.5s;
+            transform: scale(1.1);
+          
+        }
+
+         .fl {
+            color: rgb(66, 66, 141);
+            padding-top: 10px;
+            position: absolute;
+            padding-left: 65px;
+
+        } 
+
+        .mo {
+            position: absolute;
+            top: 50px;
+            left: 45px;
+        } 
+
+        .de {
+            position: absolute;
+            top: 75px;
+            left: 40px;
+        }
+
+        .pe {
+            position: absolute;
+            top: 100px;
+            left: 100px;
+        } 
+
+        .box2 {
+            background-color: wheat;
+            border-radius: 20px;
+            left: 480px;
+             margin-top: 55px;
+            width: 350px;
+            height: 175px;
+            position: absolute;
+            box-shadow:  0 -5px 10px rgba(128, 128, 128, 0.678),
+                        0 5px 10px  rgba(128, 128, 128, 0.678),
+                        -5px 0 10px  rgba(128, 128, 128, 0.678),
+                        5px 0 10px  rgba(128, 128, 128, 0.678);
+            transition: transform 2s;
+
+        }
+
+        .box2:hover {
+            background-color: rgb(219, 190, 179);
+            transition: 0.5s;
+            transform: scale(1.1);
+
+
+        }
+
+        .pc {
+            color: rgb(66, 66, 141);
+            padding-top: 10px;
+            position: absolute;
+            padding-left: 69px;
+        }
+
+        .ev {
+            position: absolute;
+            top: 50px;
+            left: 55px;
+        }
+
+        .pu {
+            position: absolute;
+            top: 80px;
+            left: 55px;
+        }
+
+        .box3 {
+            background-color: wheat;
+            border-radius: 20px;
+            left: 900px;
+            margin-top: 55px;
+            width: 360px;
+            height: 175px;
+            position: absolute;
+            box-shadow:  0 -5px 10px rgba(128, 128, 128, 0.678),
+                        0 5px 10px  rgba(128, 128, 128, 0.678),
+                        -5px 0 10px  rgba(128, 128, 128, 0.678),
+                        5px 0 10px  rgba(128, 128, 128, 0.678);
+            transition: transform 2s;
+        }
+
+        .box3:hover {
+            background-color: rgb(219, 190, 179);
+            transition: 0.5s;
+            transform: scale(1.1);
+        }
+
+        .cl {
+            color: rgb(66, 66, 141);
+            padding-top: 10px;
+            position: absolute;
+            padding-left: 65px;
+        }
+
+        .lp {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+        }
+
+        .hs {
+            position: absolute;
+            top: 80px;
+            left: 50px;
+        }
+
+        .yp {
+            position: absolute;
+            top: 110px;
+            left: 110px;
+        }
+
+        .box4 {
+            background-color: white;
+            height: 220px;
+            margin-top: 260px;
+
+        }
+
+        .al {
+            position: absolute;
+            left: 500px;
+            top: 740px;
+            text-align: center;
+            color: rgb(29, 25, 25);
+        }
+
+        .mg {
+            top: 800px;
+            position: absolute;
+            left: 440px;
+        }
+
+        .gm {
+            position: absolute;
+            top: 835px;
+            left: 440px;
+
+        }
+
+        .gn {
+            position: absolute;
+            top: 870px;
+            left: 480px;
+        }
+
+        .get {
+            position: absolute;
+            left: 600px;
+            top: 970px;
+            text-align: center;
+            color: black;
+        }
+
+        .yn {
+            height: 30px;
+            width: 300px;
+            position: absolute;
+            left: 580px;
+            top: 1060px;
+            padding-top: 10px;
+            padding-left: 5px;
+            border-radius: 5px;
+            border: 1px solid gray;
+            background-color: white;
+            font-size: 10px;
+        }
+
+        .ye {
+            height: 30px;
+            width: 300px;
+            position: absolute;
+            left: 580px;
+            top: 1120px;
+            padding-top: 10px;
+            padding-left: 5px;
+            border-radius: 5px;
+            border: 1px solid gray;
+            background-color: white;
+            font-size: 10px;
+        }
+
+        .tx {
+            height: 60px;
+            width: 300px;
+            position: absolute;
+            left: 580px;
+            top: 1180px;
+            padding-top: 10px;
+            padding-left: 5px;
+            border-radius: 5px;
+            border: 1px solid gray;
+            background-color: white;
+            font-size: 10px;
+        }
+
+        .bt {
+            background-color: rgb(15, 53, 155);
+            height: 30px;
+            width: 160px;
+            position: absolute;
+            left: 580px;
+            top: 1275px;
+            padding-top: 5px;
+            padding-left: 5px;
+            border-radius: 5px;
+        }
+
+        .bt:hover {
+            background-color: rgb(102, 102, 155);
+            color: black;
+        }
+
+        .footer {
+            position: absolute;
+            background-color: black;
+            height: 100px;
+            width: 1358px;
+            top: 1350px;
+
+        }
+
+        h4 {
+            position: absolute;
+            color: white;
+            left: 560px;
+            top: 20px;
+        }
+
+        #pp {
+            position: absolute;
+            color: blue;
+            top: 60px;
+            left: 630px;
+        }
+    </style>
+</head>
+
+<body style="background-color: rgb(185, 196, 196);">
+    <div class="header">
+        <h2>YourBrand</h2>
+        <p>Contect</p>
+        <p>Home</p>
+        <p>Features</p>
+        <p>About</p>
+    </div>
+
+    <div class="cont">
+        <h1 class="wel">Welcome to Something</h1>
+        <h1 class="aw">Awesome</h1>
+        <p class="p1">A beautiful fixed-width website buit with pure HTML & CSS. No responsiveness</p>
+        <p class="p2">No JawaScript.Just classic web.</p>
+
+        <h4 class="ge">Get Started</h4>
+    </div>
+
+    <div class="box1">
+        <h3 class="fl">Fast & Lightweight</h3>
+        <p class="mo">No media queris, no mobile</p>
+        <p class="de">menu, no bloat. Pure desktop</p>
+        <p class="pe">perfection</p>
+       
+    </div>
+
+    <div class="box2">
+        <h3 class="pc">Pixel-Perfect Control</h3>
+        <p class="ev">Eveything stay exactly where you</p>
+        <p class="pu">put it-on every screen size.</p>
+    </div>
+
+    <div class="box3">
+        <h3 class="cl">Classic Web Feel</h3>
+        <p class="lp">Like it's2010 again-but prettier</p>
+        <p class="hs">Horizontal scroll on small screens?</p>
+        <p class="yp">Yes please</p>
+
+    </div>
+
+    <div class="box4">
+        <h1 class="al">About The Non-Responsive Layout</h1>
+        <p class="mg">This layout is deliberately fixed at 1000px wide and will never adapt.On phones?You'll get a tiny
+        </p>
+        <p class="gm">zomeed-out version with Horizontal scrolling-just like the good old days.No hamburger menus.</p>
+        <p class="gn">no collapsing columns,no viewport tricks.Pure,unapologetic desktop design.</p>
+    </div>
+
+    <div class="box5">
+        <h1 class="get">Get In Touch</h1>
+        <div class="yn">Your Name</div>
+        <div class="ye">Your Email</div>
+        <textarea class="tx">Your Message</textarea>
+        <button class="bt">Send Message</button>
+    </div>
+
+    <div class="footer">
+        <h4>@2025 YourBrand.Proudly non-reponsive since 2025.</h4>
+        <p id="pp">Privacy Ploicy . Terms of Service</p>
+
+    </div>
+</body>
+
+</html>

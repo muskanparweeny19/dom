@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Temperature Converter</h2>
+
+    Celsius:
+    <input type="number" id="celsius">
+    <br><br>
+    
+    Fahrenheit:
+    <input type="number" id="Fahrenheit">
+    <br><br>
+
+    <button onclick="convertTemp()">Convert</button>
+
+    <script>
+        function convertTemp(){
+        let c=document.getElementById("celsius").value;
+        let f=(c*9/5)+32; 
+        document.getElementById("fahrenheit").value=f;
+        }
+    </script>
+</body>
+</html>
+
+   <!-- widthout button-->
+    <!DOCTYPE html>
+    <html>
+    <body>
+        <h2>Temperature Converter</h2>
+        <input type="number" id="celsius" placeholder="celsius">
+        <input type="number" id="fahrenheit"placeholder="Fahrenheit">
+
+        <script>
+            let celsius=document.getElementById("celsius");
+            let fahrenheit=document.getElementById("fahrenheit");
+            //Celsius-Fahrenheit
+
+            celsius.addEventListener("input",function(){
+            let c=Number(celsius.value);
+            fahrenheit.value=(c*9/5)+32;
+            });
+            //Fahrenheit-Celsius
+
+            fahrenheit.addEventListener("input",function(){
+            let c=Number(celsius.value);
+            fahrenheit.value=(c*9/5)+32;
+            });
+        </script>
+    </body>
+    </html>

@@ -1,0 +1,189 @@
+5m
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html form</title>
+    <style>
+        #box {
+            background-color:white;
+            height: 400px;
+            width: 390px;
+            border-radius: 10px;
+            position: absolute;
+            left: 300px;
+            top: 60px;
+            text-align: center;
+           
+        }
+
+        body {
+            background-color: rgb(73, 103, 129);
+        }
+
+        h2 {
+            position: absolute;
+            top: 5px;
+            left: 130px;
+        }
+
+        #fn {
+            position: absolute;
+            top: 65px;
+            left: 5px;
+        }
+
+        #firstname {
+            position: absolute;
+            top: 85px;
+            border-radius: 3px;
+            left: 5px;
+        }
+
+        #ln {
+            position: absolute;
+            top: 65px;
+            left: 190px;
+        }
+
+        #lastname {
+            position: absolute;
+            top: 85px;
+            border-radius: 3px;
+            left: 190px;
+        }
+
+        #pn {
+            position: absolute;
+            top: 110px;
+            left: 5px;
+        }
+
+        #phone {
+            position: absolute;
+            top: 137px;
+            border-radius: 3px;
+            left: 5px;
+        }
+
+        #em {
+            position: absolute;
+            top: 110px;
+            left: 190px;
+        }
+
+        #email {
+            position: absolute;
+            top: 137px;
+            border-radius: 3px;
+            left: 190px;
+        }
+
+        #cn {
+            position: absolute;
+            top: 160px;
+            left: 5px;
+        }
+
+        #country {
+            position: absolute;
+            top: 185px;
+            border-radius: 3px;
+            left: 5px;
+            display: block;
+            height: 20px;
+            width: 370px;
+        }
+
+        #ps {
+            position: absolute;
+            top: 215px;
+            left: 5px;
+        }
+
+        #pass {
+            position: absolute;
+            top: 240px;
+            border-radius: 3px;
+            left: 5px;
+        }
+
+        #cps {
+            position: absolute;
+            top: 215px;
+            left: 190px;
+        }
+
+        #c-pass {
+            position: absolute;
+            top: 240px;
+            border-radius: 3px;
+            left: 190px;
+        }
+
+        #snp {
+            position: absolute;
+            top: 280px;
+            left: 30px;
+            background-color: rgb(18, 50, 192);
+            display: block;
+            height: 25px;
+            width: 300px;
+            color: white;
+
+        }
+
+        p {
+            position: absolute;
+            top: 320px;
+            left: 120px;
+            color: rgb(17, 57, 104);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box">
+        <form>
+            <h1>Sign Up</h1>
+            <label for="firstname" id="fn">First Name:</label><br>
+            <input id="firstname" type="text" name="firstname">
+
+            <label for="lastname" id="ln">Last Name:</label><br>
+            <input id="lastname" type="text" name="lastname"><br>
+
+            <label for="phone" id="pn">Phone No:</label><br>
+            <input id="phone" type="number" name="phone">
+
+            <label for="email" id="em">Email:</label><br>
+            <input id="email" type="email" name="email">
+
+            <label for="country" id="cn">country:</label><br>
+            <select id="country" name="country">
+                <option value="c1">Select your country</option>
+                <option>India</option>
+                <option>Japan</option>
+                <option>Pakistan</option>
+                <option>Nepal</option>
+            </select>
+
+            <label for="pass" id="ps">Password:</label>
+            <input id="pass" type="password" name="password">
+
+            <label for="c-pass" id="cps">Confirm Password:</label>
+            <input id="c-pass" type="password" name="c-pass">
+
+            <button id="snp">sign up</button>
+
+            <p>Forgot Password?</p>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
+

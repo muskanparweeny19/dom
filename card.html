@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main{
+            background-color: rgb(19, 17, 177);
+            height: 400px;
+            display: flex;
+            justify-content: space-around;
+            /* transition: transform 2s ease; */
+            flex-wrap: wrap;
+             transition: background-color 1s ease-out, transform 1s ease-out;
+        }
+        .card{
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            margin: 30px;
+            background-color: yellow;
+            height: 200px;
+            width: 20%;
+            border-radius: 10px;
+           box-shadow: -10px 10px 5px #aaaaaa,10px 10px 5px #aaaaaa ;
+
+        }
+        .card:hover{
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+
+        <div class="card">
+            <h3>Fast & Lightweight</h3>
+            <p>No, meddia queires, no mobile menu, no bloat, Pure desktiop perfection</p>
+        </div>
+        <div class="card">
+            <h3>Pixel-Perfect Control</h3>
+            <p>Everything stays excatly where you put it-con every screen size</p>
+        </div>
+        <div class="card">
+            <h3>Classic Web Feel</h3>
+            <p>like it's 2010 again-but prettier Horizontal scroll on small screens? Yes Please!</p>
+        </div>
+    </div>
+    
+</body>
+</html>

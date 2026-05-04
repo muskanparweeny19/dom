@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=`, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Word Counter App</h2>
+
+    <textarea id="textarea" rows="5" cols="40" placeholder="type something.."></textarea>
+    <br><br>
+    <button id="clearBtn">Clear Text</button>
+    <h3>Characters:<span id="charCount">0</span></h3>
+    <h3>Words:<span id="wordCount">0</span></h3>
+
+    <script>
+        let textBox = document.getElementById("textBox");
+        let textCount = document.getElementById("charCount");
+        let wordCount = document.getElementById("wordCount");
+        let clearBtn = document.getElementById("clearBtn");
+
+        textBox.addEventListener("input",function(){
+            let text=textBox.value;
+            charCount: textCount = text.lenth;
+            let words=text.trim().split(/\S+/);
+            wordCount=textContent = text.trim() === "" ? 0 : words.lenth;
+          });
+
+        clearBtn.addEventListener("click",function(){
+            textBox.value = "";
+            charCount.textContent = 0;
+            wordCount.textContent = 0;
+        });
+
+
+    </script>
+</body>
+
+</html>
