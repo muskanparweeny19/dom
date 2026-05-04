@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Slideshow</title>
+</head>
+<body>
+
+    <h2>Image Slideshow</h2>
+
+    <img id="slider" src="sur.jpg" width="300" height="200">
+
+    <br><br>
+
+    <button onclick="prevImage()">Previous</button>
+    <button onclick="nextImage()">Next</button>
+
+    <script>
+        var images = ["sur.jpg", "sky.jpg", "sur.jpg"];
+        var index = 0;
+
+        function showImage() {
+            document.getElementById("slider").src = images[index];
+        }
+
+        function nextImage() {
+            index++;
+            if (index >= images.length) {
+                index = 0;
+            }
+            showImage();
+        }
+
+        function prevImage() {
+            index--;
+            if (index < 0) {
+                index = images.length - 1;
+            }
+            showImage();
+        }
+    </script>
+
+</body>
+</html>

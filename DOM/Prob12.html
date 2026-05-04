@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class Length</title>
+</head>
+<body>
+
+    <button class="btn">Button 1</button>
+    <button class="btn">Button 2</button>
+    <button class="btn">Button 3</button>
+
+    <p id="result"></p>
+
+    <button onclick="findLength()">Find Length</button>
+
+    <script>
+        function findLength() {
+            let elements = document.getElementsByClassName("btn");
+            let length = elements.length;
+
+            document.getElementById("result").innerText = 
+                "Total elements with class 'btn': " + length;
+        }
+    </script>
+
+</body>
+</html>

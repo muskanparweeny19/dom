@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <input type="text" name="card">
+    <input type="text" name="card">
+    <input type="text" name="card">
+
+    <p id="result"></p>
+
+    <button onclick="findLength()">Find Length</button>
+
+    <script>
+        function findLength() {
+            let elements = document.getElementsByName("card");
+            let length = elements.length;
+
+            document.getElementById("result").innerText =
+                "Total elements with name 'card': " + length;
+        }
+    </script>
+
+</body>
+</html>

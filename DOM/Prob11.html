@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Paragraph Color</title>
+</head>
+<body>
+
+    <p>This is paragraph 1</p>
+    <p>This is paragraph 2</p>
+    <p>This is paragraph 3</p>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+        function changeColor() {
+            let paras = document.getElementsByTagName("p");
+
+            for (let i = 0; i < paras.length; i++) {
+                paras[i].style.color = "blue";
+            }
+        }
+    </script>
+
+</body>
+</html>
