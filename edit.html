@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="task">Go to gym</p>
+
+    <script>
+       const p = document.getElementById("task");
+       const editbtn=document.createElement('button');
+       document.body.appendChild(editbtn);
+
+      editbtn.onclick = function (){
+       const newText  = prompt("Edit task",p.textContent);
+       if(newText !== null && newText !== ""){
+        p.textContent = newText;
+       }
+      }
+    </script>
+</body>
+</html>
